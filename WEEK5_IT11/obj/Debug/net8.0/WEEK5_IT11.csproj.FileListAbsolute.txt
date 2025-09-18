@@ -1,0 +1,14 @@
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\bin\Debug\net8.0\WEEK5_IT11.exe
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\bin\Debug\net8.0\WEEK5_IT11.deps.json
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\bin\Debug\net8.0\WEEK5_IT11.runtimeconfig.json
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\bin\Debug\net8.0\WEEK5_IT11.dll
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\bin\Debug\net8.0\WEEK5_IT11.pdb
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.GeneratedMSBuildEditorConfig.editorconfig
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.AssemblyInfoInputs.cache
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.AssemblyInfo.cs
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.csproj.CoreCompileInputs.cache
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.dll
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\refint\WEEK5_IT11.dll
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.pdb
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\WEEK5_IT11.genruntimeconfig.cache
+D:\Giorgi_Melikadze\C#_practice\WEEK5_IT11\WEEK5_IT11\obj\Debug\net8.0\ref\WEEK5_IT11.dll
